@@ -1,4 +1,4 @@
-#include<bits/std++.h>
+#include<bits/stdc++.h>
 using namespace std;
 
 void calculator(char s, float x, float y){
